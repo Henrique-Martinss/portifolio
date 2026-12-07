@@ -60,7 +60,7 @@ h1, h2, .destaque-titulo, .info-projetos, .cert-nome, .projetos-popup h3 {
     width: 42px;
     height: 42px;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: 10px;
     border: 1px solid var(--linha);
     display: block;
 }
@@ -215,6 +215,7 @@ h1 em {
 
 .foto-perfil {
     width: 300px;
+    height: 400px;
     max-width: 100%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
@@ -389,15 +390,20 @@ h1 em {
     border: 1px solid var(--linha);
     border-radius: 16px;
     padding: 0;
+    padding-top: 66.6667%;
     overflow: hidden;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .destaque-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    height: 100%;
     object-fit: cover;
     border-radius: 12px;
     display: block;
@@ -1097,6 +1103,7 @@ h1 em {
 
     .foto-perfil {
         width: 240px;
+        height: 320px;
     }
 
     .sobre, .habilidades, .destaque, .projetos, .certificados, .contato {
