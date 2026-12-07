@@ -24,15 +24,27 @@ const modal = document.getElementById("modalProjetos");
 const abrir = document.getElementById("abrirProjetos");
 const fechar = document.getElementById("fecharModal");
 
+function fecharModalProjetos() {
+    modal.classList.remove("ativo");
+    document.body.style.overflow = "";
+}
+
 if (abrir && modal) {
-    abrir.addEventListener("click", () => modal.classList.add("ativo"));
+    abrir.addEventListener("click", () => {
+        modal.classList.add("ativo");
+        document.body.style.overflow = "hidden";
+    });
 }
 if (fechar && modal) {
-    fechar.addEventListener("click", () => modal.classList.remove("ativo"));
+    fechar.addEventListener("click", fecharModalProjetos);
 }
 if (modal) {
     window.addEventListener("click", (e) => {
-        if (e.target === modal) modal.classList.remove("ativo");
+        if (e.target === modal) fecharModalProjetos();
+    });
+    // Fecha com a tecla Escape
+    window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("ativo")) fecharModalProjetos();
     });
 }
 
