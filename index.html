@@ -9,18 +9,18 @@
     <link rel="icon" type="image/png" href="img/logoste.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <title>Henrique Martins | Desenvolvedor Front-End</title>
     <meta name="description"
-        content="Portfólio de Henrique Martins, Desenvolvedor Front-End especializado em criar interfaces modernas, responsivas e focadas na experiência do usuário.">
+        content="Portfólio de Henrique Martins, desenvolvedor front-end em Caxias do Sul. Primeiro projeto de cliente: o site da Trip Burguer, com cardápio ao vivo e pagamento via PIX.">
     <meta name="author" content="Henrique Martins">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.henriquemartinsdev.com.br/">
     <meta property="og:title" content="Henrique Martins | Desenvolvedor Front-End">
     <meta property="og:description"
-        content="Conheça os projetos e habilidades de Henrique Martins, Desenvolvedor Front-End especializado em criar interfaces modernas e responsivas. Vamos conversar?">
+        content="Desenvolvedor front-end em Caxias do Sul. Conheça o projeto da Trip Burguer e os outros trabalhos de Henrique Martins.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.henriquemartinsdev.com.br/">
     <meta property="og:image" content="https://www.henriquemartinsdev.com.br/img/foto-perfil.png">
@@ -29,10 +29,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Henrique Martins | Desenvolvedor Front-End">
     <meta name="twitter:description"
-        content="Conheça os projetos e habilidades de Henrique Martins, Desenvolvedor Front-End especializado em criar interfaces modernas e responsivas.">
+        content="Desenvolvedor front-end em Caxias do Sul. Conheça o projeto da Trip Burguer e os outros trabalhos de Henrique Martins.">
     <meta name="twitter:image" content="https://www.henriquemartinsdev.com.br/img/foto-perfil.png">
     <!-- Theme Color -->
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#FAF6EF">
     <!-- Preload imagem crítica (LCP) -->
     <link rel="preload" as="image" href="img/foto-perfil.png">
     <!-- Schema.org JSON-LD -->
@@ -59,8 +59,6 @@
 </head>
 
 <body>
-
-    <canvas id="particulas" class="particulas"></canvas>
 
     <div id="loader">
         <div class="spinner"></div>
@@ -93,15 +91,30 @@
     <main>
         <header class="topo">
             <section id="inicio" class="cabecalho">
+                <div class="hero-texto">
+                    <p class="hero-kicker">Desenvolvedor front-end · Caxias do Sul — RS</p>
+                    <h1>Henrique <em>Martins</em></h1>
+                    <p class="hero-lead">Faço sites para pequenos negócios.</p>
+                    <p class="hero-intro">
+                        Meu primeiro projeto de cliente é o site da Trip Burguer, uma hamburgueria daqui de Caxias
+                        do Sul: cardápio ao vivo, carrinho de pedidos e pagamento via PIX — tudo no ar e
+                        funcionando. Estou no começo da carreira, aprendendo na prática, e procurando os
+                        próximos projetos.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#destaque" class="botao-primario">Ver o projeto da Trip Burguer</a>
+                        <a href="https://wa.me/5554981507387" target="_blank" rel="noopener noreferrer" class="botao-secundario">Chamar no WhatsApp</a>
+                    </div>
+                </div>
                 <div class="perfil-container">
                     <img src="img/foto-perfil.png" alt="Foto de perfil de Henrique Martins, Desenvolvedor Front-End"
-                        class="foto-perfil" fetchpriority="high" width="768" height="1377">
+                        class="foto-perfil" fetchpriority="high" width="1254" height="1254">
                     <div class="sub-perfil">
                         <div class="localizacao">
                             <svg class="icone-local" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
                                 fill="currentColor">
                                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
-                                <circle cx="12" cy="9" r="2.5" fill="white" />
+                                <circle cx="12" cy="9" r="2.5" fill="#FAF6EF" />
                             </svg>
                             <span class="caxias">Caxias do Sul - RS</span>
                         </div>
@@ -111,41 +124,29 @@
                         </a>
                     </div>
                 </div>
-                <div class="info">
-                    <h1><strong>Henrique Martins</strong></h1>
-                    <p class="cabecalho-sub-titulo">Desenvolvedor Front-End</p>
-                </div>
-            </section>
-
-            <section id="sobre" class="sobre">
-                <div class="sobre-caixa">
-                    <p class="sobre-paragrafo">
-                        Apaixonado por tecnologia, atualmente focado no front-end, estou me dedicando a dominar HTML,
-                        CSS e
-                        JavaScript para
-                        construir experiências web intuitivas e responsivas. Em constante aprendizado, busco aplicar
-                        meus
-                        conhecimentos em projetos práticos que me desafiem a resolver problemas reais.
-                    </p><br>
-                    <p class="sobre-paragrafo">
-                        Minha missão é transformar ideias em interfaces funcionais e atraentes, focando na usabilidade e
-                        na
-                        performance. Estou aberto a oportunidades para colaborar com equipes dinâmicas e contribuir com
-                        soluções criativas.
-                    </p><br>
-                    <p class="sobre-paragrafo">
-                        Se você procura um profissional em crescimento, motivado e comprometido com a evolução contínua
-                        no
-                        universo do desenvolvimento web, vamos conversar!
-                    </p>
-                </div>
             </section>
         </header>
 
+        <section id="sobre" class="sobre">
+            <p class="kicker">Sobre mim</p>
+            <h2 class="secao-titulo">Um começo, com trabalho de verdade.</h2>
+            <div class="sobre-caixa">
+                <p class="sobre-paragrafo">
+                    Comecei a programar porque queria construir coisas que as pessoas usam. Hoje trabalho com HTML,
+                    CSS e JavaScript e aprendo fazendo: meu primeiro cliente foi uma hamburgueria de Caxias do Sul,
+                    e o site dela recebe pedidos e pagamentos pelo PIX todos os dias.
+                </p>
+                <p class="sobre-paragrafo">
+                    Estou no início e não escondo isso. Por isso começo por projetos pequenos, para negócios
+                    pequenos — e entrego com calma, atenção e o site no ar. Se você tem um negócio e precisa de uma
+                    página simples, rápida e que funcione no celular, fala comigo.
+                </p>
+            </div>
+        </section>
+
         <section id="habilidades" class="habilidades">
-            <h2 class="habilidades-titulo">
-                <span class="habilidades-destaque">HABILIDADES</span>
-            </h2>
+            <p class="kicker">Ferramentas</p>
+            <h2 class="secao-titulo">O que eu uso</h2>
             <div class="habilidades-caixa">
 
                 <div class="habilidades-card">
@@ -166,11 +167,17 @@
                     <h3 class="habilidades-nome">JavaScript</h3>
                 </div>
 
-                <!-- <div class="habilidades-card">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-                        alt="React" class="habilidades-imagem" loading="lazy" decoding="async" width="54" height="54">
-                    <h3 class="habilidades-nome">React</h3>
-                </div> -->
+                <div class="habilidades-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg"
+                        alt="Firebase" class="habilidades-imagem" loading="lazy" decoding="async" width="54" height="54">
+                    <h3 class="habilidades-nome">Firebase</h3>
+                </div>
+
+                <div class="habilidades-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+                        alt="Node.js" class="habilidades-imagem" loading="lazy" decoding="async" width="54" height="54">
+                    <h3 class="habilidades-nome">Node.js</h3>
+                </div>
 
                 <div class="habilidades-card">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git"
@@ -186,29 +193,49 @@
             </div>
         </section>
 
-        <section id="projetos" class="projetos">
-            <h2 class="projetos-titulo">
-                MEUS <span class="projetos-destaque">PROJETOS</span>
-            </h2>
-            <div class="projetos-caixa">
-                                <div class="projetos-card">
-                    <div class="imagem-container">
-                        <img src="https://www.tripburguer.com.br/img/trip.jpeg" alt="Logo Trip Burguer, projeto de Henrique Martins" class="projetos-imagem projetos-imagem-logo" loading="lazy" decoding="async" width="1280" height="1280">
-                        <div class="overlay">
-                            <a href="https://www.tripburguer.com.br/" target="_blank"
-                                rel="noopener noreferrer" class="ver-projeto">
-                                Ver Projeto
-                            </a>
-                        </div>
+        <section id="destaque" class="destaque">
+            <p class="kicker">Projeto em destaque</p>
+            <div class="destaque-caixa">
+                <div class="destaque-midia">
+                    <img src="img/trip-burguer.jpg" alt="Hambúrguer smash do Trip Burguer" class="destaque-logo" loading="lazy" decoding="async" width="1200" height="800">
+                </div>
+                <div class="destaque-conteudo">
+                    <span class="destaque-badge">Projeto real · Cliente</span>
+                    <h2 class="destaque-titulo">Trip Burguer</h2>
+                    <p class="destaque-texto">
+                        Site da Trip Burguer, hamburgueria delivery de Caxias do Sul. O cardápio fica no Firebase
+                        e muda sem mexer no código; o cliente monta o pedido no carrinho, paga via PIX pelo
+                        Mercado Pago e o pedido cai no painel da dona, que acompanha o status. Eu fiz o site
+                        inteiro: layout, cardápio, carrinho, pagamento e painel de administração.
+                    </p>
+                    <ul class="destaque-fatos">
+                        <li>Cardápio ao vivo, sem mexer no código</li>
+                        <li>Carrinho de pedidos</li>
+                        <li>Pagamento via PIX</li>
+                        <li>Painel da dona com os pedidos</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Mercado Pago (PIX)</span>
                     </div>
-                    <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Trip Burguer</h3>
-                        <p class="paragrafo-projetos">Projeto real para cliente: site de hamburgueria delivery em
-                            Caxias do Sul, com cardápio dinâmico, carrinho de pedidos e pagamento via PIX. 🍔</p>
+                    <div class="destaque-acoes">
+                        <a href="https://www.tripburguer.com.br/" target="_blank" rel="noopener noreferrer" class="botao-primario">Visitar o site</a>
+                        <a href="https://github.com/Henrique-Martinss/trip-burguer" target="_blank" rel="noopener noreferrer" class="botao-secundario">Ver o código</a>
                     </div>
                 </div>
+            </div>
+        </section>
 
-<div class="projetos-card">
+        <section id="projetos" class="projetos">
+            <p class="kicker">Mais projetos</p>
+            <h2 class="secao-titulo">Outros trabalhos</h2>
+            <p class="projetos-nota">Os projetos abaixo são estudos — páginas completas que fiz para praticar e aprender.</p>
+            <div class="projetos-caixa">
+                <div class="projetos-card">
                     <div class="imagem-container">
                         <img src="img/academia.png" alt="Projeto Academia por Henrique Martins" class="projetos-imagem" loading="lazy" decoding="async" width="1917" height="910">
                         <div class="overlay">
@@ -219,11 +246,13 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Academia</h3>
-                        <p class="paragrafo-projetos">Desenvolvimento de uma landing page moderna para academia, com
-                            foco em
-                            design atrativo, organização, responsividade das informações e boa experiência do usuário.
-                            🏋️‍♂️</p>
+                        <h3 class="info-projetos">Academia — Elite Fitness</h3>
+                        <p class="paragrafo-projetos">Landing page para academia, com modalidades, planos,
+                            depoimentos e botão de agendamento de aula experimental.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -239,11 +268,16 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Barbearia</h3>
-                        <p class="paragrafo-projetos">Aplicação web responsiva para barbearias, integrando Firebase para
-                            autenticação segura e banco de dados em tempo real. O projeto oferece uma interface elegante
-                            para clientes e um painel de controle exclusivo para o barbeiro gerenciar sua agenda com
-                            eficiência. ✂️</p>
+                        <h3 class="info-projetos">Barbearia — RA Barbearia</h3>
+                        <p class="paragrafo-projetos">Site para barbearia com apresentação de serviços e
+                            agendamento. O barbeiro gerencia a agenda num painel com login — autenticação e banco
+                            de dados em tempo real com Firebase.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Firebase</span>
+                        </div>
                     </div>
                 </div>
 
@@ -259,10 +293,13 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Clínica Estética</h3>
-                        <p class="paragrafo-projetos">Desenvolvimento de um site para clínica estética, com visual
-                            moderno e
-                            foco na apresentação de tratamentos, serviços e identidade da marca. ✨</p>
+                        <h3 class="info-projetos">Clínica Estética — Beleza Estética</h3>
+                        <p class="paragrafo-projetos">Site para clínica estética com tratamentos, resultados e
+                            depoimentos, e botão de avaliação gratuita.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -278,10 +315,13 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Clínica Médica</h3>
-                        <p class="paragrafo-projetos">Desenvolvimento de um site para clínica médica, com visual
-                            profissional e
-                            foco na apresentação de serviços, médicos e informações importantes. 🏥</p>
+                        <h3 class="info-projetos">Clínica Médica — Dra. Camila Nutri</h3>
+                        <p class="paragrafo-projetos">Site para nutricionista, com apresentação da profissional,
+                            planos alimentares e agendamento de consulta.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -297,10 +337,13 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Salão de Beleza</h3>
-                        <p class="paragrafo-projetos">Desenvolvimento de um site para salão de beleza, com design
-                            estratégico e seções pensadas para apresentar serviços, produtos e autoridade profissional.
-                            🌟</p>
+                        <h3 class="info-projetos">Salão de Beleza — Studio Hair &amp; Beauty</h3>
+                        <p class="paragrafo-projetos">Site para salão de beleza com serviços, depoimentos e
+                            agendamento de horário.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -316,11 +359,13 @@
                         </div>
                     </div>
                     <div class="caixa-texto-projeto">
-                        <h3 class="info-projetos">Consultório Odontológico</h3>
-                        <p class="paragrafo-projetos">Desenvolvimento de um site para consultório odontológico, com
-                            design
-                            limpo e estrutura voltada para apresentar tratamentos, equipe e informações da clínica. 🦷
-                        </p>
+                        <h3 class="info-projetos">Consultório Odontológico — Odonto Sorriso</h3>
+                        <p class="paragrafo-projetos">Site para consultório odontológico com tratamentos, equipe e
+                            agendamento de avaliação.</p>
+                        <div class="tags-projeto">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -351,9 +396,13 @@
                         </div>
 
                         <div class="caixa-texto-projeto">
-                            <h3>Contabilidade</h3>
-                            <p>Desenvolvimento de um site para contabilidade, com estrutura organizada e foco na
-                                apresentação clara dos serviços, áreas de atuação e informações da empresa. 📊</p>
+                            <h3>Contabilidade — ContaPro</h3>
+                            <p>Site para escritório de contabilidade, com serviços, áreas de atuação e formulário
+                                de contato.</p>
+                            <div class="tags-projeto">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
                         </div>
                     </div>
 
@@ -369,10 +418,12 @@
 
                         <div class="caixa-texto-projeto">
                             <h3>Irmãos Mario</h3>
-                            <p>Desenvolvimento de uma landing page fictícia para os Irmãos Mario, com temática criativa
-                                de
-                                serviços de encanamento e foco em uma apresentação divertida e visualmente envolvente. 🔧
-                            </p>
+                            <p>Landing page fictícia dos encanadores Mario e Luigi — um exercício de página
+                                temática, com personagens e humor.</p>
+                            <div class="tags-projeto">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
                         </div>
                     </div>
 
@@ -387,13 +438,14 @@
                         </div>
 
                         <div class="caixa-texto-projeto">
-                            <h3>Advocacia</h3>
-                            <p>Plataforma digital desenvolvida para escritórios de advocacia, focada na gestão eficiente
-                                de
-                                processos e agendamento de consultas. Uma solução que une segurança de dados a uma
-                                interface
-                                intuitiva, transmitindo profissionalismo e confiança aos clientes. ⚖️
+                            <h3>Advocacia — Oliveira &amp; Associados</h3>
+                            <p>Site para escritório de advocacia, com áreas de atuação, depoimentos e agendamento
+                                de consulta.
                             </p>
+                            <div class="tags-projeto">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
                         </div>
                     </div>
 
@@ -401,75 +453,77 @@
                 </div>
             </div>
         </div>
+
+        <section id="certificados" class="certificados">
+            <p class="kicker">Formação</p>
+            <h2 class="secao-titulo">Certificados</h2>
+
+            <div class="carrossel-container">
+
+                <button class="carrossel-btn" id="certPrev" aria-label="Certificado anterior">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <div class="carrossel-viewport">
+                    <div class="carrossel-track" id="certTrack">
+
+                        <div class="cert-card">
+                            <div class="cert-imagem-wrapper">
+                                <img src="img/Certificado - HTML.png" alt="Certificado HTML de Henrique Martins" class="cert-imagem" loading="lazy" decoding="async" width="1807" height="1217">
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-nome">HTML</h3>
+                                <p class="cert-emissor">Dev Club • 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-imagem-wrapper">
+                                <img src="img/Certificado - CSS Intermediário.png" alt="Certificado CSS Intermediário de Henrique Martins" class="cert-imagem" loading="lazy" decoding="async" width="1807" height="1217">
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-nome">CSS Intermediário</h3>
+                                <p class="cert-emissor">Dev Club • 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-imagem-wrapper">
+                                <img src="img/Certificado - Git &amp; GitHub.png" alt="Certificado Git e GitHub de Henrique Martins" class="cert-imagem">
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-nome">Git &amp; GitHub</h3>
+                                <p class="cert-emissor">Dev Club • 2026</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="carrossel-btn" id="certNext" aria-label="Próximo certificado">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+
+            </div>
+
+            <div class="carrossel-dots" id="certDots"></div>
+        </section>
+
+
+        <section id="contato" class="contato">
+            <p class="kicker">Contato</p>
+            <h2 class="secao-titulo">Vamos conversar?</h2>
+            <p class="contato-texto">Tem uma ideia de site ou precisa de uma página para o seu negócio? Me chama no WhatsApp ou manda um e-mail — respondo e a gente vê juntos o que faz sentido.</p>
+            <div class="contato-botoes">
+                <a href="https://wa.me/5554981507387" target="_blank" rel="noopener noreferrer" class="botao-contato botao-whatsapp">Chamar no WhatsApp</a>
+                <a href="mailto:henriquesantos0493@gmail.com" class="botao-contato botao-email">Enviar e-mail</a>
+            </div>
+        </section>
     </main>
-
-    <section id="certificados" class="certificados">
-        <h2 class="certificados-titulo">MEUS <span class="certificados-destaque">CERTIFICADOS</span></h2>
-
-        <div class="carrossel-container">
-
-            <button class="carrossel-btn" id="certPrev" aria-label="Certificado anterior">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="15 18 9 12 15 6"></polyline>
-                </svg>
-            </button>
-
-            <div class="carrossel-viewport">
-                <div class="carrossel-track" id="certTrack">
-
-                    <div class="cert-card">
-                        <div class="cert-imagem-wrapper">
-                            <img src="img/Certificado - HTML.png" alt="Certificado HTML de Henrique Martins" class="cert-imagem" loading="lazy" decoding="async" width="1807" height="1217">
-                        </div>
-                        <div class="cert-info">
-                            <h3 class="cert-nome">HTML</h3>
-                            <p class="cert-emissor">Dev Club • 2026</p>
-                        </div>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-imagem-wrapper">
-                            <img src="img/Certificado - CSS Intermediário.png" alt="Certificado CSS Intermediário de Henrique Martins" class="cert-imagem" loading="lazy" decoding="async" width="1807" height="1217">
-                        </div>
-                        <div class="cert-info">
-                            <h3 class="cert-nome">CSS Intermediário</h3>
-                            <p class="cert-emissor">Dev Club • 2026</p>
-                        </div>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-imagem-wrapper">
-                            <img src="img/Certificado - Git &amp; GitHub.png" alt="Certificado Git e GitHub de Henrique Martins" class="cert-imagem">
-                        </div>
-                        <div class="cert-info">
-                            <h3 class="cert-nome">Git &amp; GitHub</h3>
-                            <p class="cert-emissor">Dev Club • 2026</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <button class="carrossel-btn" id="certNext" aria-label="Próximo certificado">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="9 18 15 12 9 6"></polyline>
-                </svg>
-            </button>
-
-        </div>
-
-        <div class="carrossel-dots" id="certDots"></div>
-    </section>
-
-
-    <section id="contato" class="contato">
-        <h2 class="contato-titulo">ENTRE EM <span class="contato-destaque">CONTATO</span></h2>
-        <p class="contato-texto">Tem uma ideia de site ou precisa de uma página para o seu negócio? Vamos conversar e transformar sua ideia em um site rápido e bonito.</p>
-        <div class="contato-botoes">
-            <a href="https://wa.me/5554981507387" target="_blank" rel="noopener noreferrer" class="botao-contato botao-whatsapp">Chamar no WhatsApp</a>
-            <a href="mailto:henriquesantos0493@gmail.com" class="botao-contato botao-email">Enviar e-mail</a>
-        </div>
-    </section>
 
     <a href="https://wa.me/5554981507387" target="_blank" rel="noopener noreferrer" class="link-whatsapp">
         <img src="img/whatsapp.png" alt="Contato via WhatsApp com Henrique Martins">
