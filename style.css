@@ -107,6 +107,10 @@ h1, h2, .destaque-titulo, .info-projetos, .cert-nome, .projetos-popup h3 {
 
 .topo {
     padding-top: 72px;
+    background-image: linear-gradient(rgba(250, 246, 239, 0.55), rgba(250, 246, 239, 0.75)), url('img/fundo-inicio.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .cabecalho {
