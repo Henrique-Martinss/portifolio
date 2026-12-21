@@ -100,4 +100,22 @@ if (modal) {
     resetTimer();
 })();
 
-
+// Menu inferior: destaca a secao visivel
+(function () {
+    var items = document.querySelectorAll('.menu-inferior-item');
+    if (!items.length || !('IntersectionObserver' in window)) return;
+    var map = {};
+    items.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting && map[e.target.id]) {
+                items.forEach(function (a) { a.classList.remove('ativo'); });
+                map[e.target.id].classList.add('ativo');
+            }
+        });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) obs.observe(el);
+    });
+})();
