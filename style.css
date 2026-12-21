@@ -1159,5 +1159,6 @@ h1 em {
     }
     .menu-inferior-item svg { width: 21px; height: 21px; }
     .menu-inferior-item.ativo { background: var(--tijolo); color: #FFFDF8; }
-    .link-whatsapp { bottom: 104px; }
+    .link-whatsapp{display:none}
+    .navegacao{border-bottom:none;background:transparent;backdrop-filter:none}
 }
