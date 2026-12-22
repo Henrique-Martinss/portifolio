@@ -124,7 +124,6 @@ if (modal) {
 (function () {
     var links = document.querySelectorAll('a[href^="#"]');
     if (!links.length) return;
-    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function easeInOutCubic(t) {
         return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
     }
@@ -137,11 +136,6 @@ if (modal) {
             ev.preventDefault();
             var respiro = window.innerWidth <= 768 ? 16 : 96;
             var destino = Math.max(0, alvo.getBoundingClientRect().top + window.scrollY - respiro);
-            if (reduzido) {
-                window.scrollTo(0, destino);
-                history.replaceState(null, '', '#' + id);
-                return;
-            }
             var inicio = window.scrollY;
             var distancia = destino - inicio;
             var duracao = Math.min(1400, Math.max(700, Math.abs(distancia) * 0.55));
