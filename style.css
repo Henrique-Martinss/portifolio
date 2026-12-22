@@ -1161,4 +1161,6 @@ h1 em {
     .menu-inferior-item.ativo { background: var(--tijolo); color: #FFFDF8; }
     .link-whatsapp{display:none}
     .navegacao{border-bottom:none;background:transparent;backdrop-filter:none}
+    .navegacao{display:none}
+    .topo{padding-top:24px}
 }
