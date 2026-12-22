@@ -1,23 +1,4 @@
 // ===============================
-// 1. LOADER (TELA DE CARREGAMENTO)
-// ===============================
-// Esta função garante que o loader suma, não importa o que aconteça
-window.addEventListener("load", () => {
-    const loader = document.getElementById("loader");
-    if (loader) {
-        loader.classList.add("hidden");
-    }
-});
-
-// Segurança extra: se o loader não sumir em 3 segundos, forçamos a saída
-setTimeout(() => {
-    const loader = document.getElementById("loader");
-    if (loader && !loader.classList.contains("hidden")) {
-        loader.classList.add("hidden");
-    }
-}, 3000);
-
-// ===============================
 // 2. MODAL DE PROJETOS
 // ===============================
 const modal = document.getElementById("modalProjetos");
@@ -203,5 +184,25 @@ if (modal) {
             try { localStorage.setItem('acessibilidade', JSON.stringify(salvas)); } catch (e) {}
             aplicar();
         });
+    });
+})();
+
+// Menu PC: destaca a secao visivel
+(function () {
+    var links = document.querySelectorAll('.navegacao .menu-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+            if (e.isIntersecting && map[e.target.id]) {
+                links.forEach(function (a) { a.classList.remove('ativo'); });
+                map[e.target.id].classList.add('ativo');
+            }
+        });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) obs.observe(el);
     });
 })();

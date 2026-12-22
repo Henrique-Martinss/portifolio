@@ -959,49 +959,6 @@ h1 em {
 }
 
 /* ===========================
-   LOADER
-   =========================== */
-
-#loader {
-    position: fixed;
-    inset: 0;
-    background: var(--papel);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    z-index: 99999;
-    transition: opacity 0.5s ease, visibility 0.5s;
-}
-
-#loader.hidden {
-    opacity: 0;
-    visibility: hidden;
-}
-
-.spinner {
-    width: 50px;
-    height: 50px;
-    border: 4px solid rgba(34, 29, 24, 0.1);
-    border-top: 4px solid var(--tijolo);
-    border-radius: 50%;
-    animation: girar 1s linear infinite;
-}
-
-@keyframes girar {
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-.loading-text {
-    margin-top: 15px;
-    color: var(--tijolo);
-    font-size: 20px;
-    letter-spacing: 2px;
-}
-
-/* ===========================
    WHATSAPP FLUTUANTE
    =========================== */
 
@@ -1221,3 +1178,5 @@ html.sem-animacao { scroll-behavior: auto; }
     .acessibilidade { left: 14px; bottom: 104px; }
     .acessibilidade-botao { width: 50px; height: 50px; }
 }
+.menu-link.ativo { color: var(--tijolo); }
+.menu-link.ativo::after { width: 100%; }
