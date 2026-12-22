@@ -1187,3 +1187,37 @@ h1 em {
     .topo{padding-top:24px}
     html{scroll-padding-top:16px}
 }
+/* Acessibilidade */
+.acessibilidade { position: fixed; left: 24px; bottom: 24px; z-index: 9999; }
+.acessibilidade-botao {
+    width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--linha);
+    background: var(--tinta); color: var(--papel); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 12px 30px rgba(34, 29, 24, 0.28); transition: transform 0.2s ease;
+}
+.acessibilidade-botao:hover { transform: scale(1.06); }
+.acessibilidade-botao svg { width: 30px; height: 30px; }
+.acessibilidade-painel {
+    position: absolute; left: 0; bottom: 68px; width: 230px;
+    background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px;
+    box-shadow: 0 18px 44px rgba(34, 29, 24, 0.18); padding: 14px;
+    display: flex; flex-direction: column; gap: 8px;
+}
+.acessibilidade-painel[hidden] { display: none; }
+.acessibilidade-titulo { font-family: 'Fraunces', serif; font-weight: 600; color: var(--tinta); margin: 2px 4px 4px; }
+.acessibilidade-opcao {
+    text-align: left; padding: 10px 12px; border-radius: 10px; cursor: pointer;
+    border: 1px solid var(--linha); background: var(--papel); color: var(--corpo);
+    font-size: 15px; font-weight: 500; transition: background 0.2s ease, color 0.2s ease;
+}
+.acessibilidade-opcao:hover { background: var(--areia); }
+.acessibilidade-opcao[aria-pressed="true"] { background: var(--tijolo); border-color: var(--tijolo); color: #FFFDF8; }
+html.fonte-grande { font-size: 19px; }
+html.contraste { --papel: #FFFFFF; --tinta: #000000; --corpo: #111111; --suave: #222222; --linha: #555555; --cartao: #FFFFFF; --areia: #EEEEEE; --tijolo: #8A2A00; --tijolo-escuro: #6E2100; }
+html.contraste body { background-image: none; }
+html.sem-animacao *, html.sem-animacao *::before, html.sem-animacao *::after { animation: none !important; transition: none !important; }
+html.sem-animacao { scroll-behavior: auto; }
+@media (max-width: 768px) {
+    .acessibilidade { left: 14px; bottom: 104px; }
+    .acessibilidade-botao { width: 50px; height: 50px; }
+}

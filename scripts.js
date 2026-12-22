@@ -136,6 +136,11 @@ if (modal) {
             ev.preventDefault();
             var respiro = window.innerWidth <= 768 ? 16 : 96;
             var destino = Math.max(0, alvo.getBoundingClientRect().top + window.scrollY - respiro);
+            if (document.documentElement.classList.contains('sem-animacao')) {
+                window.scrollTo(0, destino);
+                history.replaceState(null, '', '#' + id);
+                return;
+            }
             var inicio = window.scrollY;
             var distancia = destino - inicio;
             var duracao = Math.min(1400, Math.max(700, Math.abs(distancia) * 0.55));
@@ -153,6 +158,50 @@ if (modal) {
                 }
             }
             animando = requestAnimationFrame(passo);
+        });
+    });
+})();
+// Painel de acessibilidade
+(function () {
+    var botao = document.querySelector('.acessibilidade-botao');
+    var painel = document.getElementById('acessibilidade-painel');
+    if (!botao || !painel) return;
+    var opcoes = painel.querySelectorAll('.acessibilidade-opcao');
+    var salvas = {};
+    try { salvas = JSON.parse(localStorage.getItem('acessibilidade') || '{}'); } catch (e) { salvas = {}; }
+    function aplicar() {
+        opcoes.forEach(function (op) {
+            var nome = op.getAttribute('data-opcao');
+            var ativo = !!salvas[nome];
+            document.documentElement.classList.toggle(nome, ativo);
+            op.setAttribute('aria-pressed', ativo ? 'true' : 'false');
+        });
+    }
+    aplicar();
+    botao.addEventListener('click', function () {
+        var abrir = painel.hidden;
+        painel.hidden = !abrir;
+        botao.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (ev) {
+        if (!painel.hidden && !ev.target.closest('.acessibilidade')) {
+            painel.hidden = true;
+            botao.setAttribute('aria-expanded', 'false');
+        }
+    });
+    document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && !painel.hidden) {
+            painel.hidden = true;
+            botao.setAttribute('aria-expanded', 'false');
+            botao.focus();
+        }
+    });
+    opcoes.forEach(function (op) {
+        op.addEventListener('click', function () {
+            var nome = op.getAttribute('data-opcao');
+            salvas[nome] = !salvas[nome];
+            try { localStorage.setItem('acessibilidade', JSON.stringify(salvas)); } catch (e) {}
+            aplicar();
         });
     });
 })();
