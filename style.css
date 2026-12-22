@@ -7,6 +7,10 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
 }
 
 :root {
@@ -1181,4 +1185,5 @@ h1 em {
     .navegacao{border-bottom:none;background:transparent;backdrop-filter:none}
     .navegacao{display:none}
     .topo{padding-top:24px}
+    html{scroll-padding-top:16px}
 }
