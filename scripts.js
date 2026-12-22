@@ -119,3 +119,46 @@ if (modal) {
         if (el) obs.observe(el);
     });
 })();
+
+// Deslize suave e lento ao clicar nas categorias
+(function () {
+    var links = document.querySelectorAll('a[href^="#"]');
+    if (!links.length) return;
+    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function easeInOutCubic(t) {
+        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    }
+    var animando = null;
+    links.forEach(function (a) {
+        a.addEventListener('click', function (ev) {
+            var id = a.getAttribute('href').slice(1);
+            var alvo = id && document.getElementById(id);
+            if (!alvo) return;
+            ev.preventDefault();
+            var respiro = window.innerWidth <= 768 ? 16 : 96;
+            var destino = Math.max(0, alvo.getBoundingClientRect().top + window.scrollY - respiro);
+            if (reduzido) {
+                window.scrollTo(0, destino);
+                history.replaceState(null, '', '#' + id);
+                return;
+            }
+            var inicio = window.scrollY;
+            var distancia = destino - inicio;
+            var duracao = Math.min(1400, Math.max(700, Math.abs(distancia) * 0.55));
+            var comeco = null;
+            if (animando) cancelAnimationFrame(animando);
+            function passo(ts) {
+                if (!comeco) comeco = ts;
+                var p = Math.min(1, (ts - comeco) / duracao);
+                window.scrollTo(0, inicio + distancia * easeInOutCubic(p));
+                if (p < 1) {
+                    animando = requestAnimationFrame(passo);
+                } else {
+                    animando = null;
+                    history.replaceState(null, '', '#' + id);
+                }
+            }
+            animando = requestAnimationFrame(passo);
+        });
+    });
+})();
